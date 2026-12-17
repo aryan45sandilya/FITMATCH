@@ -159,3 +159,7 @@ DATABASE_URL="postgres://..." ADMIN_EMAIL="you@example.com" ADMIN_PASSWORD="a-lo
 - [ ] Real product catalogue with garment measurements
 - [ ] Womenswear charts
 - [ ] Frontend test suite
+
+## Walkthrough and local checks
+
+The ranking walkthrough explains how measurements and chart quality affect recommendations. See the [code walkthrough](docs/fit-ranking.md) and [local verification guide](docs/fit-ranking-checks.md).
